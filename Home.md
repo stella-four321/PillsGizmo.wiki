@@ -1,1 +1,37 @@
-# Welcome to the PillsGizmo wiki!
+# PillsGizmo 
+### A robotic caretaker that uses Bluetooth, remote camera, and motors to safely deliver medication on time
+***
+### Team Member: Samay Chandna, Indraja Chatterjee, Stella Fournier, and Yash Kulkarni 
+Here are our presentation and demo videos: <br>
+Presentation: <br>
+Demo: <br>
+
+### Table of Contents
+* [Project Motivation](#Project-Motivation)
+* [Project Idea](#Project-Idea)
+* [Parts List](#Parts-List)
+* [Schematic & Connection Guide](#Schematic-&-Connection-Guide)
+* [What's Next for PillsGizmo](#Whats-Next-for-PillsGizmo)
+
+# Project Motivation
+Many of us have elderly relatives to care for. We love them but at times it can get difficult, especially in the fast paced post pandemic world. This brings us stress as we want to make sure they are safe and under good supervision. Our inspiration for this robot was brought by our experiences with our grandparents, particularly their pill taking habits. We noticed that pills are often mixed up, not taken on time, or not taken at all. This impacts our elderly as they suffer from the effects of not taking their medicine and could also put them in danger by taking the wrong amount. As we get busier, we stress out about this more and need to make sure they are taking their medicine correctly and safely. To give everybody peace of mind for our own mental wellness and the wellness of our elderly, we developed a robot that addresses this need. <br>
+
+# Project Idea
+PillsGrizmo gives boxes containing daily pills that are put together by the caregiver. This is to ensure that the proper amount of medicine is given every day. At the designated time for taking medication, the caregiver can access the Raspberry Pi camera live stream and navigate the PillsGizmo through Bluetooth on their phone to deliver the pills to the elderly relative. With the simple click of a button on their phone, the caregiver can activate the linear actuator, safely dispensing the pill box from a separate room at the appropriate time.
+
+# Parts List
+Electronics: <br>
+1. [mBed-LPC1768 ](https://www.sparkfun.com/products/9564) X 1
+2. [DC Gearbox Motor](https://www.adafruit.com/product/3777?gclid=CjwKCAjw0ZiiBhBKEiwA4PT9z7Ir9uhRU8_KY2CgU3fgXsuffVirM_ZRbJGQ2tLjo6gGSglhb9hM0hoC_PAQAvD_BwE) X 5
+3. [Raspberry-Pi-3](https://www.adafruit.com/product/3055) X 1
+4. [Raspberry-Pi-Camera](https://www.adafruit.com/product/5657) X 1 <br>
+
+Non-Electronics: <br>
+1. Laser-Cut Robotic Body
+2. Laser-Cut Pill Storage Tower
+3. [Rubber-Tire-Wheels-Plastic](https://www.sparkfun.com/products/13259) X 4
+
+# Schematic & Connection Guide
+
+# What's Next for PillsGizmo
+In order to transform PillsGizmo into a physical product, we must implement various adjustments, such as creating a more user-friendly pill dispensing system that dispenses pills from a higher elevation, incorporating additional features like computer vision or sonars to avoid collisions with walls, and replacing alkaline batteries with rechargeable lithium-ion batteries.
