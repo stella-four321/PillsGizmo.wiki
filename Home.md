@@ -10,7 +10,7 @@ Demo: <br>
 * [Project Motivation](#Project-Motivation)
 * [Project Idea](#Project-Idea)
 * [Parts List](#Parts-List)
-* [Schematic & Connection Guide](#Schematic-&-Connection-Guide)
+* [Schematic & Connection Guide](#Schematic-and-Connection-Guide)
 * [What's Next for PillsGizmo](#Whats-Next-for-PillsGizmo)
 
 # Project Motivation
@@ -31,7 +31,7 @@ Non-Electronics: <br>
 2. Laser-Cut Pill Storage Tower
 3. [Rubber-Tire-Wheels-Plastic](https://www.sparkfun.com/products/13259) X 4
 
-# Schematic & Connection Guide
+# Schematic and Connection Guide
 ![schematic](https://user-images.githubusercontent.com/55515655/234628006-c9a6852e-d193-4508-9bdf-a3cfb8f9b220.png)
 
 # What's Next for PillsGizmo
