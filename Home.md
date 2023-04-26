@@ -18,6 +18,7 @@ Many of us have elderly relatives to care for. We love them but at times it can 
 
 # Project Idea
 PillsGrizmo gives boxes containing daily pills that are put together by the caregiver. This is to ensure that the proper amount of medicine is given every day. At the designated time for taking medication, the caregiver can access the Raspberry Pi camera live stream and navigate the PillsGizmo through Bluetooth on their phone to deliver the pills to the elderly relative. With the simple click of a button on their phone, the caregiver can activate the linear actuator, safely dispensing the pill box from a separate room at the appropriate time.
+![4180 final project](https://user-images.githubusercontent.com/55515655/234634205-a5c245eb-9de4-4e45-a6d5-faa4f6c914dc.png)
 
 # Parts List
 Electronics: <br>
