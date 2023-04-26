@@ -6,6 +6,9 @@ Here are our presentation and demo videos: <br>
 Presentation: https://gtvault-my.sharepoint.com/:p:/g/personal/jgrilo3_gatech_edu/EWdrSyNqlU5Kn1NWyFS63-kB7LX4oJvasPu0lRdXuQyt3w?e=B3HH7f <br>
 Demo Video: https://youtu.be/R-49OuNCX0o<br>
 
+![341728404_773142361098259_5411923109834151724_n](https://user-images.githubusercontent.com/55515655/234673809-0aeebb79-d316-4ab3-9f81-45bd38abf38a.jpg)
+![343259301_894698871830731_4277116972563582060_n](https://user-images.githubusercontent.com/55515655/234673990-51c2f342-f46d-4954-bacf-b0e1d72f6628.jpg)
+
 ### Table of Contents
 * [Project Motivation](#Project-Motivation)
 * [Project Idea](#Project-Idea)
@@ -17,7 +20,8 @@ Demo Video: https://youtu.be/R-49OuNCX0o<br>
 Many of us have elderly relatives to care for. We love them but at times it can get difficult, especially in the fast paced post pandemic world. This brings us stress as we want to make sure they are safe and under good supervision. Our inspiration for this robot was brought by our experiences with our grandparents, particularly their pill taking habits. We noticed that pills are often mixed up, not taken on time, or not taken at all. This impacts our elderly as they suffer from the effects of not taking their medicine and could also put them in danger by taking the wrong amount. As we get busier, we stress out about this more and need to make sure they are taking their medicine correctly and safely. To give everybody peace of mind for our own mental wellness and the wellness of our elderly, we developed a robot that addresses this need. <br>
 
 # Project Idea
-PillsGrizmo gives boxes containing daily pills that are put together by the caregiver. This is to ensure that the proper amount of medicine is given every day. At the designated time for taking medication, the caregiver can access the Raspberry Pi camera live stream and navigate the PillsGizmo through Bluetooth on their phone to deliver the pills to the elderly relative. With the simple click of a button on their phone, the caregiver can activate the linear actuator, safely dispensing the pill box from a separate room at the appropriate time. The robotic arm is capable of picking up the box of pills and transporting it to a higher level, making it more accessible for elderly individuals to retrieve with ease.
+PillsGrizmo gives boxes containing daily pills that are put together by the caregiver. This is to ensure that the proper amount of medicine is given every day. At the designated time for taking medication, the caregiver can access the Raspberry Pi camera live stream and navigate the PillsGizmo through Bluetooth on their phone to deliver the pills to the elderly relative. With the simple click of a button on their phone, the caregiver can activate the linear actuator, safely dispensing the pill box from a separate room at the appropriate time. The robotic arm is capable of picking up the box of pills and transporting it to a higher level, making it more accessible for elderly individuals to retrieve with ease. <br>
+
 ![4180 final project](https://user-images.githubusercontent.com/55515655/234634205-a5c245eb-9de4-4e45-a6d5-faa4f6c914dc.png)
 
 # Parts List
@@ -36,4 +40,6 @@ Non-Electronics: <br>
 ![schematic](https://user-images.githubusercontent.com/55515655/234628006-c9a6852e-d193-4508-9bdf-a3cfb8f9b220.png)
 
 # What's Next for PillsGizmo
-In order to transform PillsGizmo into a physical product, we must implement various adjustments, such as creating a more user-friendly pill dispensing system that dispenses pills from a higher elevation, incorporating additional features like computer vision or sonars to avoid collisions with walls, and replacing alkaline batteries with rechargeable lithium-ion batteries.
+In order to transform PillsGizmo into a physical product, we must implement various adjustments, such as creating a more user-friendly pill dispensing system that dispenses pills from a higher elevation, incorporating additional features like computer vision or sonars to avoid collisions with walls, and replacing alkaline batteries with rechargeable lithium-ion batteries. <br>
+
+![343739813_799240607823718_8778923952141939910_n](https://user-images.githubusercontent.com/55515655/234674044-0307e9e9-5156-41c1-bbf3-e33b7be95e86.jpg)
