@@ -3,7 +3,7 @@
 ***
 ### Team Member: Samay Chandna, Indraja Chatterjee, Stella Fournier, and Yash Kulkarni 
 Here are our presentation and demo videos: <br>
-Presentation: <br>
+Presentation: https://gtvault-my.sharepoint.com/:p:/g/personal/jgrilo3_gatech_edu/EWdrSyNqlU5Kn1NWyFS63-kB7LX4oJvasPu0lRdXuQyt3w?e=B3HH7f <br>
 Demo: <br>
 
 ### Table of Contents
