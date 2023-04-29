@@ -38,7 +38,7 @@ Non-Electronics: <br>
 
 # Schematic and Connection Guide
 ![schematic](https://user-images.githubusercontent.com/55515655/234628006-c9a6852e-d193-4508-9bdf-a3cfb8f9b220.png)
-| Syntax | Description |
+| Connections |
 | ----------- | ----------- |
 | Header | Title |
 | Paragraph | Text |
