@@ -38,14 +38,12 @@ Non-Electronics: <br>
 
 # Schematic and Connection Guide
 ![schematic](https://user-images.githubusercontent.com/55515655/234628006-c9a6852e-d193-4508-9bdf-a3cfb8f9b220.png)
-| mbed | Actuator H-bridge |
-| ----------- | ----------- |
-| p22 | PWMA |
-| p11 | AIN1 |
-| p12 | AIN2 |
 
 | mbed | Drive H-bridge |
 | ----------- | ----------- |
+| VOut | VCC |
+| Battery Power | VMOT/VM |
+| VOut | STBY |
 | p26 | PWMA |
 | p25 | AIN1 |
 | p24 | AIN2 |
@@ -56,9 +54,36 @@ Non-Electronics: <br>
 | Drive H-bridge | Drive Motors |
 | ----------- | ----------- |
 | AO1 | Right Motors Red Wire |
-| AO2 | Right Motors Red Wire |
+| AO2 | Right Motors Black Wire |
 | BO1 | Left Motors Red Wire |
-| BO2 | Left Motors Red Wire |
+| BO2 | Left Motors Black Wire |
+
+| mbed | Actuator H-bridge |
+| ----------- | ----------- |
+| VOut | VCC |
+| Battery Power | VMOT/VM |
+| VOut | STBY |
+| p22 | PWMA |
+| p11 | AIN1 |
+| p12 | AIN2 |
+
+| Actuator H-bridge | Actuator Motors |
+| ----------- | ----------- |
+| AO1 | Red Wire |
+| AO2 | Black Wire |
+
+| mbed | Bluetooth Module |
+| ----------- | ----------- |
+| p28 | RXI |
+| p27 | TXO |
+| GND | GND |
+| Battery Power | Vin |
+| GND | CTS |
+
+| mbed | Arduino |
+| ----------- | ----------- |
+| p9 | RX (0) |
+| p10 | TX (1) |
 
 # What's Next for PillsGizmo
 In order to transform PillsGizmo into a physical product, we must implement various adjustments, such as creating a more user-friendly pill dispensing system that dispenses pills from a higher elevation, incorporating additional features like computer vision or sonars to avoid collisions with walls, and replacing alkaline batteries with rechargeable lithium-ion batteries. 
