@@ -64,7 +64,7 @@ Non-Electronics: <br>
 | BO1 | Left Motors Red Wire |
 | BO2 | Left Motors Black Wire |
 
-</td></td>
+</td><td>
 
 | mbed | Actuator H-bridge |
 | ----------- | ----------- |
@@ -75,7 +75,7 @@ Non-Electronics: <br>
 | p11 | AIN1 |
 | p12 | AIN2 |
 
-</td></td>
+</td><td>
 
 | Actuator H-bridge | Actuator Motors |
 | ----------- | ----------- |
@@ -92,7 +92,7 @@ Non-Electronics: <br>
 | Battery Power | Vin |
 | GND | CTS |
 
-</td></td>
+</td><td>
 
 | mbed | Arduino |
 | ----------- | ----------- |
