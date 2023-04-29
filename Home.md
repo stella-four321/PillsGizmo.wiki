@@ -41,6 +41,7 @@ Non-Electronics: <br>
 
 <table>
 <tr><th> Drive H-bridge </th><th> Drive Motors </th><th> Actuator H-bridge </th><th> Actuator Motors </th><th> Bluetooth Module </th><th> Arduino </th></tr>
+<tr><td>
 
 | mbed | Drive H-bridge |
 | ----------- | ----------- |
