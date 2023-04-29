@@ -53,6 +53,13 @@ Non-Electronics: <br>
 | p14 | BIN1 |
 | p23 | BIN2 |
 
+| Drive H-bridge | Drive Motors |
+| ----------- | ----------- |
+| AO1 | Right Motors Red Wire |
+| AO2 | Right Motors Red Wire |
+| BO1 | Left Motors Red Wire |
+| BO2 | Left Motors Red Wire |
+
 # What's Next for PillsGizmo
 In order to transform PillsGizmo into a physical product, we must implement various adjustments, such as creating a more user-friendly pill dispensing system that dispenses pills from a higher elevation, incorporating additional features like computer vision or sonars to avoid collisions with walls, and replacing alkaline batteries with rechargeable lithium-ion batteries. 
 There are two ways to the robotic arm needs to be adjusted:
