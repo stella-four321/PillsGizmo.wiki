@@ -38,10 +38,10 @@ Non-Electronics: <br>
 
 # Schematic and Connection Guide
 ![schematic](https://user-images.githubusercontent.com/55515655/234628006-c9a6852e-d193-4508-9bdf-a3cfb8f9b220.png)
-| Connections |
+| Part A | Part B |
 | ----------- | ----------- |
-| Header | Title |
-| Paragraph | Text |
+| mbed | H-bridge |
+| d | Text |
 
 # What's Next for PillsGizmo
 In order to transform PillsGizmo into a physical product, we must implement various adjustments, such as creating a more user-friendly pill dispensing system that dispenses pills from a higher elevation, incorporating additional features like computer vision or sonars to avoid collisions with walls, and replacing alkaline batteries with rechargeable lithium-ion batteries. 
