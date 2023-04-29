@@ -64,7 +64,7 @@ Non-Electronics: <br>
 | BO1 | Left Motors Red Wire |
 | BO2 | Left Motors Black Wire |
 
-</td></tr> <\table>
+</td></tr>
 
 <table>
 <tr><th> Actuator H-bridge </th><th> Actuator Motors </th></tr>
@@ -86,7 +86,7 @@ Non-Electronics: <br>
 | AO1 | Red Wire |
 | AO2 | Black Wire |
 
-</td></tr> <\table>
+</td></tr>
 
 <table>
 <tr><th> Bluetooth Module </th><th> Arduino </th></tr>
@@ -107,7 +107,7 @@ Non-Electronics: <br>
 | p9 | RX (0) |
 | p10 | TX (1) |
 
-</td></tr> <\table>
+</td></tr>
 
 # What's Next for PillsGizmo
 In order to transform PillsGizmo into a physical product, we must implement various adjustments, such as creating a more user-friendly pill dispensing system that dispenses pills from a higher elevation, incorporating additional features like computer vision or sonars to avoid collisions with walls, and replacing alkaline batteries with rechargeable lithium-ion batteries. 
