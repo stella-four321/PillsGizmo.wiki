@@ -41,7 +41,6 @@ Non-Electronics: <br>
 
 <table>
 <tr><th> Drive H-bridge </th><th> Drive Motors </th><th> Actuator H-bridge </th><th> Actuator Motors </th><th> Bluetooth Module </th><th> Arduino </th></tr>
-<tr><td>
 
 | mbed | Drive H-bridge |
 | ----------- | ----------- |
@@ -64,7 +63,7 @@ Non-Electronics: <br>
 | BO1 | Left Motors Red Wire |
 | BO2 | Left Motors Black Wire |
 
-</td></tr>
+</td></td>
 
 | mbed | Actuator H-bridge |
 | ----------- | ----------- |
@@ -75,14 +74,14 @@ Non-Electronics: <br>
 | p11 | AIN1 |
 | p12 | AIN2 |
 
-</td></tr>
+</td></td>
 
 | Actuator H-bridge | Actuator Motors |
 | ----------- | ----------- |
 | AO1 | Red Wire |
 | AO2 | Black Wire |
 
-</td></tr>
+</td></td>
 
 | mbed | Bluetooth Module |
 | ----------- | ----------- |
@@ -92,7 +91,7 @@ Non-Electronics: <br>
 | Battery Power | Vin |
 | GND | CTS |
 
-</td></tr>
+</td></td>
 
 | mbed | Arduino |
 | ----------- | ----------- |
