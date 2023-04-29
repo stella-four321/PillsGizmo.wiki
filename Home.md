@@ -1,7 +1,7 @@
 # PillsGizmo 
 ### A robotic caretaker that uses Bluetooth, remote camera, and motors to safely deliver medication on time
 ***
-### Team Member: Samay Chandna, Indraja Chatterjee, Stella Fournier, and Yash Kulkarni 
+### Team Members: Samay Chandna, Indraja Chatterjee, Stella Fournier, and Yash Kulkarni 
 Here are our presentation and demo videos: <br>
 Presentation: https://gtvault-my.sharepoint.com/:p:/g/personal/jgrilo3_gatech_edu/EWdrSyNqlU5Kn1NWyFS63-kB7LX4oJvasPu0lRdXuQyt3w?e=B3HH7f <br>
 Demo Video: https://youtu.be/R-49OuNCX0o<br>
