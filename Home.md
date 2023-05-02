@@ -16,7 +16,7 @@ Demo Video: https://youtu.be/R-49OuNCX0o<br>
 * [Schematic & Connection Guide](#Schematic-and-Connection-Guide)
 * [What's Next for PillsGizmo](#Whats-Next-for-PillsGizmo)
 
-# Project Motivation
+# Project Motivation``
 Many of us have elderly relatives to care for. We love them but at times it can get difficult, especially in the fast paced post pandemic world. This brings us stress as we want to make sure they are safe and under good supervision. Our inspiration for this robot was brought by our experiences with our grandparents, particularly their pill taking habits. We noticed that pills are often mixed up, not taken on time, or not taken at all. This impacts our elderly as they suffer from the effects of not taking their medicine and could also put them in danger by taking the wrong amount. As we get busier, we stress out about this more and need to make sure they are taking their medicine correctly and safely. To give everybody peace of mind for our own mental wellness and the wellness of our elderly, we developed a robot that addresses this need. <br>
 
 # Project Idea
@@ -37,7 +37,7 @@ Non-Electronics: <br>
 3. [Rubber-Tire-Wheels-Plastic](https://www.sparkfun.com/products/13259) X 4
 
 # Schematic and Connection Guide
-![schematic](https://user-images.githubusercontent.com/55515655/234628006-c9a6852e-d193-4508-9bdf-a3cfb8f9b220.png)
+![schematic](![image](https://user-images.githubusercontent.com/22991136/235735329-1c72e945-83e8-42c0-b90f-c4fbcd2ed2d7.png)
 
 <table>
 <tr><th> Drive H-bridge </th><th> Drive Motors </th></tr>
