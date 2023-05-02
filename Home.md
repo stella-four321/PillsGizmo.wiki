@@ -121,7 +121,7 @@ Non-Electronics: <br>
 In order to transform PillsGizmo into a physical product, we must implement various adjustments, such as creating a more user-friendly pill dispensing system that dispenses pills from a higher elevation, incorporating additional features like computer vision or sonars to avoid collisions with walls, and replacing alkaline batteries with rechargeable lithium-ion batteries. 
 There are two ways to the robotic arm needs to be adjusted:
 1. Change control of the robotic arm from arduino to mbed. We have enough control pins on the mbed and this would reduce price and complexity of the project.
-2. Power distribution: we can use a battery pack instead of connecting several 9V or AA batteries in parallel to increase power, we can use a rechargeable battery pack since it has more power capability and is more sustainable. 
+2. Power distribution: we can use a battery pack instead of connecting several 9V or AA batteries in parallel to increase power, we can use a rechargeable battery pack since it has more power capability and is more sustainable. This will also allow for the arm to be controlled via Arduino as we would have common grounding. Using an arduino can also allow us to implement more things on the robot should we run out of space on the Mbed.
 <br>
 
 ![343739813_799240607823718_8778923952141939910_n](https://user-images.githubusercontent.com/55515655/234674044-0307e9e9-5156-41c1-bbf3-e33b7be95e86.jpg)
