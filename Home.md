@@ -107,6 +107,14 @@ Non-Electronics: <br>
 | p9 | RX (0) |
 | p10 | TX (1) |
 
+| Arduino | Servos |
+| ----------- | ----------- |
+| Battery Power | Red Wire |
+| GND | Brown Wire |
+| DIGITAL 6 | Arm Servo 1 |
+| DIGITAL 5 | Arm Servo 2 |
+| DIGITAL 3 | Arm Servo 3 |
+
 </td></tr> </table>
 
 # What's Next for PillsGizmo
